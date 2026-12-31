@@ -1,3 +1,5 @@
+**Deprecated. use ioBroker.devices or ioBroker.aura**
+
 ![Logo](admin/mobile.png)
 # ioBroker.mobile
 
